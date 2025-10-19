@@ -1,0 +1,20 @@
+{
+  "name": "mrsock",
+  "version": "0.0.0",
+  "description": "A simple Matrix RTC Websocket application.",
+  "main": "lib/index.js",
+  "author": "Half-Shot <me@half-shot.uk>",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node24": "^24.0.1",
+    "@types/node": "^24.8.1",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "yarn@4.9.4"
+}

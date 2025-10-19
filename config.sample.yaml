@@ -1,0 +1,18 @@
+homeserver:
+  domain: abc
+  asToken: def
+  hsToken: ghi
+
+http:
+  asPort: 1234
+  apiPort: 5678
+
+session:
+  lifetimeLimit: 1h
+  messageSizeLimit: 5m
+  messagesPerSecond: 10
+  messagesBurst: 20
+  maxSessionsPerUser: 3
+  maxSessionsPerHomeserver: 50
+
+  
